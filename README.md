@@ -11,4 +11,6 @@ There is a mixture of Python experience among the attendees. In order to plan a 
 
 You should get a Napari window that opens and looks like the picture SetupCheck.png. If you do not, please email me so I can help! There will not be time to troubleshoot the setup during the training session, you can still attend the training, but will not be able to follow along with the coding. You are welcome to use your own images during the training session if they are in .tif format.
 
-To learn more about image analysis with python, take a look at [Neubais bioimage analysis with python course](https://github.com/guiwitz/neubias_academy_biapy)
+To learn more about image analysis with python, take a look at:
+- [Neubais bioimage analysis with python course](https://github.com/guiwitz/neubias_academy_biapy)
+- [Data carpentry's image processing with python course](https://datacarpentry.github.io/image-processing/index.html)
