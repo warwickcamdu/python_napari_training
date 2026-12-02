@@ -22,3 +22,6 @@ To learn more about image analysis with python, take a look at:
 
 ## Image Data
 The image data used is from the LMRG Image Analysis Study - nuclei datasets: https://doi.org/10.5281/zenodo.6560759
+
+## AI Declaration
+Github Copilot using models GPT-6 Luna and GPT-6.1 Terra was used to debug and review the training materials. The authors reviewed and adapted the suggestions made.
