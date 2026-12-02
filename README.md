@@ -5,9 +5,9 @@ Training materials for python/napari workshops
 ### Instructions to attendees:
 
 There is a mixture of Python experience among the attendees. In order to plan a training session that I hope everyone will benefit from, before the session please can you:
-- Everyone: Download and unzip the attached zip folder (make sure you know where you've saved it)
-- Beginner Python users: I recommend installing Anaconda. After installing please follow the step by step instructions in AnacondaSetup.pdf. If you do not see the napari window at then end, or if you have any other issues, please email me so I can help!
-- Experienced Python users: Create and activate a virtual environment with Python 3.12 or above. Install these packages in the environment:
+- Everyone: Download the zip folder (make sure you know where you've saved it)
+- Beginner Python users: I recommend installing Anaconda. After installing please follow the step by step instructions in Python-Napari-Setup.pdf. If you do not see the napari window at then end, or if you have any other issues, please email me so I can help!
+- Experienced Python users: Create and activate a virtual environment with Python 3.12. Install these packages in the environment:
   - **napari** (including its optional components): `python -m pip install "napari[all]"`
   - **Matplotlib**: `python -m pip install matplotlib`
   - **Jupyter Notebook** (optional, if you want to use notebooks): `python -m pip install notebook`
