@@ -14,3 +14,6 @@ You should get a Napari window that opens and looks like the picture SetupCheck.
 To learn more about image analysis with python, take a look at:
 - [Neubais bioimage analysis with python course](https://github.com/guiwitz/neubias_academy_biapy)
 - [Data carpentry's image processing with python course](https://datacarpentry.github.io/image-processing/index.html)
+
+## Image Data
+The image data used is from the LMRG Image Analysis Study - nuclei datasets: https://doi.org/10.5281/zenodo.6560759
